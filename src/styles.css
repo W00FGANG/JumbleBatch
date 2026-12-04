@@ -206,35 +206,14 @@ a {
   transform: translateY(-7.5px) rotate(-45deg);
 }
 
-/* Hero Section — Vibrant Studio Jade & Mint Product Stage */
+/* Hero Section — Hawaiʻi Sunset Landing Backdrop */
 .hero {
   position: relative;
-  /* Balanced vibrant studio green: bright, lively mint-jade spotlights with a rich medium-emerald backdrop */
-  background:
-    radial-gradient(
-      ellipse 30% 60% at 12% 50%,
-      rgba(138, 247, 214, 0.65) 0%,
-      rgba(64, 209, 166, 0.32) 55%,
-      transparent 82%
-    ),
-    radial-gradient(
-      ellipse 30% 60% at 88% 50%,
-      rgba(138, 247, 214, 0.65) 0%,
-      rgba(64, 209, 166, 0.32) 55%,
-      transparent 82%
-    ),
-    radial-gradient(
-      circle at 50% 50%,
-      rgba(158, 250, 221, 0.6) 0%,
-      rgba(64, 209, 166, 0.28) 48%,
-      transparent 75%
-    ),
-    linear-gradient(
-      135deg,
-      #34b891 0%,
-      #229975 48%,
-      #147a5b 100%
-    );
+  background-color: #0b4a38;
+  background-image: url("/assets/images/hawaii_landing_bg.jpg");
+  background-size: cover;
+  background-position: center 45%;
+  background-repeat: no-repeat;
   min-height: 750px;
   display: flex;
   justify-content: center;
@@ -244,27 +223,33 @@ a {
   overflow: hidden;
   border-bottom: 4px solid #6ee7b7;
   box-shadow:
-    inset 0 16px 40px rgba(255, 255, 255, 0.14),
-    inset 0 -24px 48px rgba(6, 46, 35, 0.32);
+    inset 0 18px 42px rgba(4, 30, 22, 0.35),
+    inset 0 -28px 54px rgba(4, 30, 22, 0.5);
 }
 
-/* Studio directional key-light beam from top-left */
+/* Subtle tropical emerald-tinted atmospheric veil so the Hawaiʻi sunset shines while keeping text & cookies crisp */
 .hero::before {
   content: "";
   position: absolute;
   inset: 0;
   background:
+    radial-gradient(
+      ellipse 56% 62% at 50% 48%,
+      rgba(6, 46, 36, 0.24) 0%,
+      rgba(6, 46, 36, 0.42) 70%,
+      rgba(4, 30, 22, 0.56) 100%
+    ),
     linear-gradient(
-      120deg,
-      rgba(255, 255, 255, 0.22) 0%,
-      transparent 45%,
-      rgba(6, 48, 36, 0.24) 100%
+      180deg,
+      rgba(7, 59, 46, 0.32) 0%,
+      rgba(11, 83, 66, 0.14) 45%,
+      rgba(6, 46, 36, 0.48) 100%
     );
   pointer-events: none;
   z-index: 0;
 }
 
-/* Center stage studio ring reflection */
+/* Soft center spotlight behind title & Order cookie */
 .hero::after {
   content: "";
   position: absolute;
@@ -276,11 +261,11 @@ a {
   border-radius: 50%;
   background: radial-gradient(
     circle,
-    rgba(216, 253, 240, 0.42) 0%,
-    rgba(110, 231, 183, 0.14) 55%,
+    rgba(216, 253, 240, 0.2) 0%,
+    rgba(110, 231, 183, 0.08) 52%,
     transparent 74%
   );
-  filter: blur(10px);
+  filter: blur(12px);
   pointer-events: none;
   z-index: 0;
 }
